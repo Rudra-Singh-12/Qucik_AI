@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+@import "tailwindcss";
+
+/* Define your custom light theme */
+:root {
+  --color-primary: #1E3A8A; /* Strong blue for buttons and highlights */
+  --color-primary-light: #3B82F6; /* Lighter blue for hover */
+  --color-background: #F8FAFC; /* Very light gray/white background */
+  --color-text: #0F172A; /* Very dark blue-gray for text */
+}
+
+/* Apply global font (optional — avoid styling everything else) */
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+/* Utility fallback (if not using Tailwind config) */
+.bg-primary {
+  background-color: var(--color-primary);
+}
+.bg-primary-light {
+  background-color: var(--color-primary-light);
+}
+.text-primary {
+  color: var(--color-primary);
+}
+
+
+.reset-tw, .reset-tw * {
+  all: revert !important;
+  box-sizing: border-box;
+  font-family: inherit;
+  line-height: inherit;
+}
+.cl-drawerRoot{
+  z-index: 10;
+}
