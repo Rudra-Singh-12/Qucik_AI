@@ -1,124 +1,136 @@
-🚀 Quick AI
+# 🚀 Quick AI
 
-Quick AI is a full-stack AI-powered platform that enables users to generate content, edit images, review resumes, and more — all with a modern UI and scalable backend.
+**Quick AI** is a full-stack **AI-powered platform** that empowers users to generate content, edit images, review resumes, and more — featuring a **modern UI** and a **scalable backend**.
 
-✨ Features
+---
 
-🔐 User Authentication (Clerk-based login & signup)
+## ✨ Features
 
-🤖 AI Tools
+### 🔐 User Authentication
 
-Blog Title Generator
+* Clerk-based secure login & signup
 
-Article Writer
+### 🤖 AI Tools
 
-Resume Reviewer
+* **Blog Title Generator** – Generate catchy blog titles instantly
+* **Article Writer** – Create engaging articles powered by AI
+* **Resume Reviewer** – Get instant feedback on resumes
+* **Image Generator** – Generate high-quality AI images
+* **Background/Object Removal** – Smart background remover
 
-Image Generator
+### 📊 Dashboard
 
-Background/Object Removal
+* Manage and organize all your AI creations with ease
 
-📊 Dashboard for managing creations
+### 📂 Cloud Storage
 
-📂 Cloud Storage Integration with Cloudinary
+* Integrated with **Cloudinary** for storing and optimizing media assets
 
-🌐 Fully Deployable on Vercel (Server + Client)
+### 🌐 Deployment
 
-🛠️ Tech Stack
-Frontend
+* Fully deployable on **Vercel** for both server and client
 
-React + Vite
+---
 
-Tailwind CSS
+## 🛠️ Tech Stack
 
-Axios
+### 🖥️ Frontend
 
-Backend
+* **React + Vite**  → Modern frontend setup for high performance
+* **Tailwind CSS**  → Utility-first CSS framework for responsive design
+* **Axios**  → Simplified HTTP requests
 
-Node.js + Express
+### ⚙️ Backend
 
-Neon DB (Database)
+* **Node.js + Express**  → RESTful API framework
+* **Neon DB**  → PostgreSQL-based scalable database
+* **Clerk**  → Authentication & user management
+* **Cloudinary**  → Media storage & processing
+* **Multer**  → File upload handling
 
-Clerk (Authentication)
+### ☁️ Deployment
 
-Cloudinary (Media Storage)
+* **Vercel** → Deployment platform for both backend and frontend
 
-Multer (File Uploads)
+---
 
-Deployment
+## 📦 Dependencies Overview
 
-Vercel (both frontend & backend)
+### 🔧 Backend (`/Server`)
 
-📦 Dependencies & Their Roles
-Backend (Server/)
+| Package                 | Role                                    |
+| ----------------------- | --------------------------------------- |
+| `express`               | Web framework for building REST APIs    |
+| `neon-db`               | Connects to Neon DB for data storage    |
+| `@clerk/clerk-sdk-node` | Clerk SDK for user authentication       |
+| `bcryptjs`              | Secure password hashing (optional)      |
+| `multer`                | File upload management                  |
+| `cloudinary`            | Image processing & cloud storage        |
+| `cors`                  | Enables frontend-backend communication  |
+| `dotenv`                | Loads environment variables from `.env` |
+| `nodemon`               | Auto-restarts server during development |
 
-express → Web framework for building REST APIs
+### 💻 Frontend (`/client`)
 
-neon-db → Connects to Neon DB for data storage and management
+| Package               | Role                              |
+| --------------------- | --------------------------------- |
+| `react`               | Build dynamic UI components       |
+| `react-dom`           | Renders React components to DOM   |
+| `react-router-dom`    | Client-side routing               |
+| `axios`               | HTTP client for API communication |
+| `tailwindcss`         | Utility-first styling             |
+| `vite`                | Build tool for fast development   |
+| `eslint` & `prettier` | Linting & formatting tools        |
 
-@clerk/clerk-sdk-node → Clerk SDK for user authentication
+---
 
-bcryptjs → Password hashing for secure user authentication (if needed in certain scenarios)
+## 📂 Project Structure
 
-multer → Handles file uploads (images, documents)
-
-cloudinary → Media storage & image processing
-
-cors → Enables cross-origin requests (frontend ↔ backend)
-
-dotenv → Loads environment variables from .env
-
-nodemon (dev) → Auto-restarts server on file changes
-
-Frontend (client/)
-
-react → Frontend library for building UI
-
-react-dom → Renders React components to the DOM
-
-react-router-dom → Client-side routing (navigation)
-
-axios → HTTP client for API requests
-
-tailwindcss → Utility-first CSS framework for styling
-
-vite → Fast development build tool
-
-eslint & prettier (dev) → Code linting & formatting for consistency
-
-📂 Project Structure
+```
 Quick_AI-master/
-│── Server/                 # Backend API
-│   ├── Controller/          # User & AI controllers
-│   ├── Middleware/          # Authentication middleware (Clerk)
-│   ├── Routes/              # API route definitions
-│   ├── config/              # DB & Cloudinary configs
-│   ├── server.js            # Main entry point
-│   └── package.json         # Backend dependencies
 │
-│── client/                  # Frontend app
-│   ├── public/              # Static assets
+├── Server/                   # Backend API
+│   ├── Controller/            # Handles AI & user logic
+│   ├── Middleware/            # Authentication middleware (Clerk)
+│   ├── Routes/                # API route definitions
+│   ├── config/                # DB & Cloudinary configs
+│   ├── server.js              # Main entry point
+│   └── package.json           # Backend dependencies
+│
+├── client/                    # Frontend app
+│   ├── public/                # Static assets
 │   ├── src/
-│   │   ├── Components/      # UI Components
-│   │   ├── Pages/           # Application pages
-│   │   ├── assets/          # Icons & images
-│   │   ├── App.jsx          # App root
-│   │   └── main.jsx         # React entry
-│   └── package.json         # Frontend dependencies
-└── README.md (this file)
+│   │   ├── Components/        # UI components
+│   │   ├── Pages/             # Application pages
+│   │   ├── assets/            # Icons & images
+│   │   ├── App.jsx            # App root
+│   │   └── main.jsx           # React entry point
+│   └── package.json           # Frontend dependencies
+│
+└── README.md                  # Documentation
+```
 
-⚙️ Installation
-1. Clone the repo
-git clone https://github.com/yourusername/Qucik_AI.git
-cd Qucik_AI-master
+---
 
-2. Setup Backend
+## ⚙️ Installation
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/yourusername/Quick_AI.git
+cd Quick_AI-master
+```
+
+### 2️⃣ Setup Backend
+
+```bash
 cd Server
 npm install
+```
 
+Create a `.env` file inside the `Server/` directory:
 
-Create a .env file inside Server/ with:
-
+```env
 PORT=5000
 NEON_DB_URI=your_neon_db_connection_string
 CLERK_FRONTEND_API=your_clerk_frontend_api
@@ -126,64 +138,95 @@ CLERK_API_KEY=your_clerk_api_key
 CLOUDINARY_CLOUD_NAME=your_cloud_name
 CLOUDINARY_API_KEY=your_api_key
 CLOUDINARY_API_SECRET=your_api_secret
+```
 
+Run the backend:
 
-Run the server:
-
+```bash
 npm start
+```
 
-3. Setup Frontend
+### 3️⃣ Setup Frontend
+
+```bash
 cd ../client
 npm install
 npm run dev
+```
 
-▶️ Running the App
+---
 
-Frontend: http://localhost:5173
+## ▶️ Running the App
 
-Backend API: http://localhost:5000
+| Service     | URL                                            |
+| ----------- | ---------------------------------------------- |
+| Frontend    | [http://localhost:5173](http://localhost:5173) |
+| Backend API | [http://localhost:5000](http://localhost:5000) |
 
-🌍 Deployment on Vercel
+---
 
-Deploy the Server folder as a separate Vercel project (API backend).
+## 🌍 Deployment on Vercel
 
-Deploy the Client folder as another Vercel project (frontend).
+1. **Deploy the Server** folder as a separate Vercel project (API backend).
+2. **Deploy the Client** folder as another Vercel project (frontend).
 
-In the Client .env, configure:
+Add this in the Client `.env` file:
 
+```env
 VITE_API_URL=https://your-backend.vercel.app
+```
 
-📡 API Endpoints
-User Routes (/api/user)
+---
 
-POST /signup → Register a new user (via Clerk)
+## 📡 API Endpoints
 
-POST /login → Authenticate user (via Clerk)
+### 👤 User Routes (`/api/user`)
 
-GET /profile → Get user profile (auth required, via Clerk)
+| Method | Endpoint   | Description                           |
+| ------ | ---------- | ------------------------------------- |
+| POST   | `/signup`  | Register a new user (Clerk)           |
+| POST   | `/login`   | Authenticate user (Clerk)             |
+| GET    | `/profile` | Retrieve user profile (Auth required) |
 
-AI Routes (/api/ai)
+### 🤖 AI Routes (`/api/ai`)
 
-POST /generate-text → Generate blog/article
+| Method | Endpoint             | Description                |
+| ------ | -------------------- | -------------------------- |
+| POST   | `/generate-text`     | Generate blog or article   |
+| POST   | `/review-resume`     | Resume analysis & feedback |
+| POST   | `/generate-image`    | AI image generation        |
+| POST   | `/remove-background` | Remove image background    |
 
-POST /review-resume → Resume analysis
+---
 
-POST /generate-image → AI image generation
+## 🤝 Contributing
 
-POST /remove-background → Remove background from image
+1. **Fork** the repository
+2. **Create a new branch**
 
-🤝 Contributing
+   ```bash
+   git checkout -b feature-name
+   ```
+3. **Commit your changes**
 
-Fork the repo
+   ```bash
+   git commit -m "Add new feature"
+   ```
+4. **Push your branch**
 
-Create a feature branch (git checkout -b feature-name)
+   ```bash
+   git push origin feature-name
+   ```
+5. **Open a Pull Request**
 
-Commit changes (git commit -m "Add feature")
+---
 
-Push (git push origin feature-name)
+## 📜 License
 
-Open a Pull Request
+This project is licensed under the **MIT License**.
 
-📜 License
+---
 
-This project is licensed under the MIT License.
+## 💡 Acknowledgements
+
+Special thanks to **Clerk**, **Cloudinary**, **Neon**, and **Vercel** for making this project possible.
